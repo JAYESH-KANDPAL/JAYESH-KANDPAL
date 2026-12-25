@@ -35,7 +35,6 @@
 - 🛠️ **Currently Building:** [**PulseStream**](https://github.com/JAYESH-KANDPAL/pulsestream) — a fault-tolerant Go + Apache Kafka (KRaft) + TimescaleDB + ML anomaly detection platform
 - 🧠 **Focus Areas:** AI Systems & Cloud • DevOps • Distributed ML (PyTorch, Ray) • Observability (Datadog) • Backend & Systems Engineering
 - 📚 **Architecture:** Authoring [**System Design Playbook**](https://github.com/JAYESH-KANDPAL/system-design-playbook) — 12 senior-level deep dives on GPU batching, multi-agent AI orchestration, RAG, and global inference
-- 🌱 **Open Source:** Exploring GSoC / LFX / MLH via [**fellowship-oss-hub**](https://github.com/JAYESH-KANDPAL/fellowship-oss-hub)
 
 ---
 
@@ -46,7 +45,6 @@
 | [**PulseStream**](https://github.com/JAYESH-KANDPAL/pulsestream)<br><sub>Distributed Log & ML Anomaly Platform</sub> | • Sub-ms async ingestion (`202 Accepted`) via Go Fiber + Sarama `AsyncProducer`<br>• Atomic Redis Lua token bucket (`1,000 rps/service`), Kafka DLQ & crash-safe 24h idempotency<br>• 60s sliding-window `IsolationForest` anomaly detection streamed live over FastAPI WebSockets<br>• CI/CD with multi-arch (`amd64`/`arm64`) GHCR builds & k6 stress tests up to `5,000 VUs` | `Go` `Kafka` `Redis` `TimescaleDB` `Python` `FastAPI` `Next.js` `Docker` |
 | [**System Design Playbook**](https://github.com/JAYESH-KANDPAL/system-design-playbook)<br><sub>12 Senior-Level Architecture Deep Dives</sub> | • Covers multi-agent AI orchestration, continuous batching / PagedAttention, Perplexity-style RAG, GPU batch inference, edge IoT, privacy-preserving analytics, and webhook delivery<br>• Each design includes scale math, Mermaid diagrams, APIs, failure modes, and trade-offs | `System Design` `AI Infra` `Distributed Systems` `Mermaid` |
 | [**BareMetal32**](https://github.com/JAYESH-KANDPAL/baremetal32)<br><sub>Educational 32-bit x86 Hobby Kernel</sub> | • Freestanding ELF32/i386 kernel booting via GRUB Multiboot v1<br>• Custom linker script, BSS clearing, 16 KiB bootstrap stack, VGA text console & `kprintf`<br>• Reproducible build, Multiboot validation target, ISO packaging & QEMU run setup | `C` `x86 Assembly` `GRUB` `QEMU` `Make` |
-| [**Fellowship OSS Hub**](https://github.com/JAYESH-KANDPAL/fellowship-oss-hub)<br><sub>Cloud Open-Source Automation Hub</sub> | • 100% cloud-based tracker and workflow hub for GSoC / LFX / MLH contributions<br>• Includes automated policy & anti-ban guardrail checks in Python + GitHub Actions | `Python` `GitHub Actions` |
 
 ---
 
