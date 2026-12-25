@@ -12,7 +12,7 @@
 </p>
 
 <p>
-  <strong>AI Systems & Cloud Engineer</strong> (Python, PyTorch, Ray, React, K8s, AWS/OCI).<br/>
+  <strong>Dev OPS & Cloud Engineer</strong> (Python, PyTorch, Ray, React, K8s, AWS/OCI).<br/>
   Shipping end-to-end distributed ML apps with Datadog observability. <strong>Open to work.</strong>
 </p>
 
