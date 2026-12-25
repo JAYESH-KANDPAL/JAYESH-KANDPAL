@@ -1,13 +1,19 @@
 <div align="center">
 
 <a href="https://github.com/JAYESH-KANDPAL">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Jayesh+Kandpal+%F0%9F%91%8B;Backend+%26+Distributed+Systems+Engineer;AI+Infrastructure+%26+Systems+Builder;Open+to+Remote+Opportunities+%F0%9F%8C%8D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Jayesh+Kandpal+%F0%9F%91%8B;AI+Systems+%26+Cloud+Engineer;DevOps+%26+Distributed+ML+Infrastructure;Open+to+Work+%E2%80%A2+Open+to+Remote+%F0%9F%8C%8D" alt="Typing SVG" />
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Remote-2EA043?style=for-the-badge&logo=globe&logoColor=white" alt="Open to Remote" />
-  <img src="https://img.shields.io/badge/Hiring-Available%20Immediately-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Available Immediately" />
+  <img src="https://img.shields.io/badge/Role-AI%20Systems%20%26%20Cloud%20Engineer-6F42C1?style=for-the-badge" alt="AI Systems & Cloud Engineer" />
+  <img src="https://img.shields.io/badge/Focus-DevOps%20%26%20Distributed%20ML-FF6B35?style=for-the-badge" alt="DevOps & Distributed ML" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work%20%7C%20Remote-2EA043?style=for-the-badge&logo=globe&logoColor=white" alt="Open to Work & Remote" />
   <img src="https://komarev.com/ghpvc/?username=JAYESH-KANDPAL&label=Profile%20Views&color=58A6FF&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<p>
+  <strong>AI Systems & Cloud Engineer</strong> (Python, PyTorch, Ray, React, K8s, AWS/OCI).<br/>
+  Shipping end-to-end distributed ML apps with Datadog observability. <strong>Open to work.</strong>
 </p>
 
 <p>
@@ -23,11 +29,11 @@
 
 ## 👨‍💻 About Me
 
-I build **high-concurrency distributed systems, real-time data pipelines, and low-level infrastructure**—from Go/Kafka ingestion engines with ML anomaly detection down to a bootable 32-bit x86 kernel in C and assembly.
+**AI Systems & Cloud Engineer** focused on **DevOps, high-concurrency distributed systems, and end-to-end ML infrastructure**—shipping distributed ML applications with observability (Datadog), container orchestration (Docker / Kubernetes), and cloud deployments (AWS / OCI), alongside low-level systems work in Go, C, and x86 assembly.
 
-- 🌍 **Availability:** **Open to Remote** roles worldwide (Full-Time, Contract, Internships, & Fellowships)
+- 🌍 **Availability:** **Open to Work / Open to Remote** roles worldwide (Full-Time, Contract, Internships, & Fellowships)
 - 🛠️ **Currently Building:** [**PulseStream**](https://github.com/JAYESH-KANDPAL/pulsestream) — a fault-tolerant Go + Apache Kafka (KRaft) + TimescaleDB + ML anomaly detection platform
-- 🧠 **Focus Areas:** Distributed Systems • Backend Engineering • AI/ML Infrastructure • Systems Programming
+- 🧠 **Focus Areas:** AI Systems & Cloud • DevOps • Distributed ML (PyTorch, Ray) • Observability (Datadog) • Backend & Systems Engineering
 - 📚 **Architecture:** Authoring [**System Design Playbook**](https://github.com/JAYESH-KANDPAL/system-design-playbook) — 12 senior-level deep dives on GPU batching, multi-agent AI orchestration, RAG, and global inference
 - 🌱 **Open Source:** Exploring GSoC / LFX / MLH via [**fellowship-oss-hub**](https://github.com/JAYESH-KANDPAL/fellowship-oss-hub)
 
@@ -49,13 +55,24 @@ I build **high-concurrency distributed systems, real-time data pipelines, and lo
 <div align="center">
 
 **Languages & Low-Level**  
-<img src="https://skillicons.dev/icons?i=go,python,ts,c,bash&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=python,go,ts,c,bash&theme=dark" alt="Languages" />
+
+**AI, ML & Frontend**  
+<img src="https://skillicons.dev/icons?i=pytorch,react,nextjs,fastapi,tailwind&theme=dark" alt="AI ML and Frontend" />
 
 **Backend, Streaming & Data**  
-<img src="https://skillicons.dev/icons?i=kafka,redis,postgres,fastapi,nodejs,nextjs&theme=dark" alt="Backend and Data" />
+<img src="https://skillicons.dev/icons?i=kafka,redis,postgres,nodejs&theme=dark" alt="Backend and Data" />
 
-**DevOps, Cloud & Tooling**  
-<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,tailwind,git&theme=dark" alt="DevOps and Tooling" />
+**DevOps, Cloud & Observability**  
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,linux,git&theme=dark" alt="DevOps and Cloud" />
+
+<p>
+  <img src="https://img.shields.io/badge/Ray-028CF0?style=flat-square&logo=ray&logoColor=white" alt="Ray" />
+  <img src="https://img.shields.io/badge/Oracle%20Cloud%20(OCI)-F80000?style=flat-square&logo=oracle&logoColor=white" alt="OCI" />
+  <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" alt="Datadog" />
+  <img src="https://img.shields.io/badge/DevOps-2496ED?style=flat-square&logo=docker&logoColor=white" alt="DevOps" />
+  <img src="https://img.shields.io/badge/Kubernetes%20(K8s)-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+</p>
 
 </div>
 
@@ -76,7 +93,7 @@ I build **high-concurrency distributed systems, real-time data pipelines, and lo
 
 ## 📫 Let's Connect
 
-I am **actively looking for remote opportunities** in **Backend Engineering, Distributed Systems, and AI/ML Infrastructure**.
+I am **actively looking for remote opportunities** in **AI Systems & Cloud Engineering, DevOps, Distributed Systems, and ML Infrastructure**.
 
 <div align="center">
 
@@ -91,5 +108,5 @@ I am **actively looking for remote opportunities** in **Backend Engineering, Dis
 </div>
 
 <div align="center">
-  <sub>⭐️ Built around real shipped code — check out the pinned repos above!</sub>
+  <sub>⭐️ Open to work • Open to remote • Built around real shipped code!</sub>
 </div>
