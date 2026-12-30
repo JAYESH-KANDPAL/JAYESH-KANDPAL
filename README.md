@@ -5,13 +5,13 @@
 
 <!-- Subtle Animated Typing Line -->
 <a href="https://github.com/JAYESH-KANDPAL">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Building+fault-tolerant+Go+%2B+Kafka+%2B+ML+pipelines;Booting+a+custom+x86+kernel+live+in+your+browser;Open+to+Work+%E2%80%A2+Remote+Worldwide" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Booting+a+custom+x86+kernel+live+in+your+browser;Building+fault-tolerant+Go+%2B+Kafka+%2B+ML+pipelines;Open+to+Work+%E2%80%A2+Remote+Worldwide" alt="Typing animation" />
 </a>
 
 <br/>
 
 <p>
-  <a href="https://jayesh-kandpal.github.io/baremetal32/"><img src="https://img.shields.io/badge/Live%20OS%20Demo-BareMetal32%20%E2%86%97-1F6FEB?style=for-the-badge" alt="Live BareMetal32 Demo" /></a>
+  <a href="https://jayesh-kandpal.github.io/baremetal32/"><img src="https://img.shields.io/badge/Flagship%20OS%20Demo-BareMetal32%20%E2%86%97-1F6FEB?style=for-the-badge" alt="Live BareMetal32 Demo" /></a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work%20%7C%20Remote-2EA043?style=for-the-badge" alt="Open to Work" />
   <img src="https://komarev.com/ghpvc/?username=JAYESH-KANDPAL&label=Views&color=161B22&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -29,11 +29,11 @@
 
 ### About
 
-I engineer **resilient backend services, high-concurrency streaming pipelines, and distributed ML infrastructure** — bridging cloud orchestration (**Go, Python, Kafka, Kubernetes, AWS/OCI, Datadog**) with low-level systems (**C, x86 Assembly**).
+I engineer **low-level systems, resilient backend services, high-concurrency streaming pipelines, and distributed ML infrastructure** — bridging bare-metal **C &amp; x86 Assembly** with cloud orchestration (**Go, Python, Kafka, Kubernetes, AWS/OCI, Datadog**).
 
-- **Available now:** Backend, DevOps/SRE, Cloud &amp; AI Infrastructure roles (**Remote / Full-Time**)
-- **Flagship:** [**PulseStream**](https://github.com/JAYESH-KANDPAL/pulsestream) — Go + Kafka (KRaft) + Redis Lua + TimescaleDB + real-time ML anomaly detection
-- **Try in browser:** [**BareMetal32**](https://jayesh-kandpal.github.io/baremetal32/) — my custom 32-bit x86 kernel running live via WebAssembly (`v86`)
+- **Available now:** Systems, Backend, DevOps/SRE, Cloud &amp; AI Infrastructure roles (**Remote / Full-Time**)
+- **Flagship:** [**BareMetal32**](https://github.com/JAYESH-KANDPAL/baremetal32) ([**Live Demo ↗**](https://jayesh-kandpal.github.io/baremetal32/)) — freestanding 32-bit x86 kernel running live in your browser via WebAssembly (`v86`)
+- **Also featured:** [**PulseStream**](https://github.com/JAYESH-KANDPAL/pulsestream) — Go + Kafka (KRaft) + Redis Lua + TimescaleDB + real-time ML anomaly detection
 
 ---
 
@@ -41,8 +41,8 @@ I engineer **resilient backend services, high-concurrency streaming pipelines, a
 
 | Project | Engineering Highlights | Stack &amp; Status |
 | :--- | :--- | :--- |
+| [**BareMetal32**](https://github.com/JAYESH-KANDPAL/baremetal32) ⭐ <sub>(Flagship)</sub><br><sub>32-bit x86 Kernel · <a href="https://jayesh-kandpal.github.io/baremetal32/"><strong>Live Demo ↗</strong></a></sub> | • Freestanding ELF32/i386 kernel booting via GRUB Multiboot v1<br>• Custom linker script, VGA console, `kprintf`, PMM &amp; heap allocators<br>• ASan/UBSan host unit tests, ISO build &amp; headless QEMU boot check in CI | `C` `x86 ASM` `GRUB` `QEMU`<br>![CI](https://github.com/JAYESH-KANDPAL/baremetal32/actions/workflows/build.yml/badge.svg) |
 | [**PulseStream**](https://github.com/JAYESH-KANDPAL/pulsestream)<br><sub>Distributed Log &amp; ML Anomaly Platform</sub> | • Sub-ms async ingestion (`202 Accepted`) via Go Fiber + Sarama `AsyncProducer`<br>• Atomic Redis Lua token bucket (`1,000 rps/svc`), Kafka DLQ &amp; 24h idempotency<br>• 60s sliding-window `IsolationForest` streamed over FastAPI WebSockets<br>• Multi-arch GHCR CI/CD + `k6` stress tests up to `5,000 VUs` | `Go` `Kafka` `Redis` `TimescaleDB` `FastAPI` `Next.js` |
-| [**BareMetal32**](https://github.com/JAYESH-KANDPAL/baremetal32)<br><sub>32-bit x86 Kernel · <a href="https://jayesh-kandpal.github.io/baremetal32/"><strong>Live Demo ↗</strong></a></sub> | • Freestanding ELF32/i386 kernel booting via GRUB Multiboot v1<br>• Custom linker script, VGA console, `kprintf`, PMM &amp; heap allocators<br>• ASan/UBSan host unit tests, ISO build &amp; headless QEMU boot check in CI | `C` `x86 ASM` `GRUB` `QEMU`<br>![CI](https://github.com/JAYESH-KANDPAL/baremetal32/actions/workflows/build.yml/badge.svg) |
 | [**System Design Playbook**](https://github.com/JAYESH-KANDPAL/system-design-playbook)<br><sub>12 FAANG-Level Architecture Deep Dives</sub> | • Multi-agent AI orchestration, PagedAttention, RAG, GPU batching &amp; edge IoT<br>• Capacity math, Mermaid diagrams, API contracts, failure modes &amp; trade-offs | `System Design` `AI Infra` `LLM` `RAG`<br>![Docs CI](https://github.com/JAYESH-KANDPAL/system-design-playbook/actions/workflows/docs-check.yml/badge.svg) |
 | [**DevOps Journey**](https://github.com/JAYESH-KANDPAL/devops-journey)<br><sub>8-Stage Cloud &amp; SRE Lab</sub> | • Hands-on progression from Linux internals &amp; networking to Docker, Compose, Kubernetes, GitHub Actions CI/CD &amp; cloud deployments | `Linux` `Docker` `Kubernetes` `CI/CD` |
 
@@ -85,11 +85,11 @@ I engineer **resilient backend services, high-concurrency streaming pipelines, a
 
 <div align="center">
 
-<p>Actively interviewing for <strong>Backend, DevOps/SRE, Cloud &amp; AI Infrastructure</strong> roles.</p>
+<p>Actively interviewing for <strong>Systems, Backend, DevOps/SRE, Cloud &amp; AI Infrastructure</strong> roles.</p>
 
+[![Flagship OS Demo](https://img.shields.io/badge/Flagship%20Live-BareMetal32-2EA043?style=for-the-badge)](https://jayesh-kandpal.github.io/baremetal32/)
 [![GitHub](https://img.shields.io/badge/GitHub-JAYESH--KANDPAL-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JAYESH-KANDPAL)
-[![PulseStream](https://img.shields.io/badge/Flagship-PulseStream-58A6FF?style=for-the-badge&logo=apachekafka&logoColor=white)](https://github.com/JAYESH-KANDPAL/pulsestream)
-[![Live OS Demo](https://img.shields.io/badge/Boot%20Live-BareMetal32-2EA043?style=for-the-badge)](https://jayesh-kandpal.github.io/baremetal32/)
+[![PulseStream](https://img.shields.io/badge/PulseStream-Kafka%20%2B%20ML-58A6FF?style=for-the-badge&logo=apachekafka&logoColor=white)](https://github.com/JAYESH-KANDPAL/pulsestream)
 
 <!-- Add your LinkedIn & Email:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE)
